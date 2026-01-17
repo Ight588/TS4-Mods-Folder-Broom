@@ -1,0 +1,25 @@
+{
+  "language": "ru.json",
+  "search_mode": "ts4script",
+  "allowed_extensions": [
+    ".ts4script",
+    ".package",
+    ".json",
+    ".log",
+    ".ini",
+    ".cfg"
+  ],
+  "allowed_date_formats": [
+    ".ts4script"
+  ],
+  "last_date_filter": null,
+  "ignored_directories": [
+    "__MACOSX",
+    ".git"
+  ],
+  "ignored_files": [
+    "mc_lastexception.html"
+  ],
+  "mods_path": "C:\\Users\\user\\Documents\\Electronic Arts\\The Sims 4\\Mods",
+  "include_query_in_similarity": true
+}
