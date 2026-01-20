@@ -78,5 +78,6 @@ List:
 ## Future plans
 - MacOS release... sometime soon.
 - I'm NOT planning to add cache cleanup feature. I don't think it would be ethical towards Andirz to do (as he has a script that does exactly that) - and while yes, it's locked behind a paywall, it's also the easiest "script" to write imaginable that anyone can google how to make and make it in less than five minutes, so I frankly consider it a "laziness tax" and I would frankly do the same in his place.
+- Advanced CC handling: previewing CC files, sorting by in-game tags (e.g. type of clothing, hair, and so on). You might like GameTimeDev’s Sims 4 Mod Manager: https://gametimedev.de/S4MM/
 - If you have any suggestions or found any bugs, please let me know; in that case, I might also ask you to archive your mods folder and send it to me for experiments.
 
